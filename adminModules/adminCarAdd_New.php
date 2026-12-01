@@ -1,5 +1,7 @@
 <?php
-//echo "dobijena slika {$_FILES['image']['name']}";
+require_once __DIR__ . '/../security/adminGuard.php';
+require_admin_api();
+
 $serverResponse = '';
 try {
 
@@ -76,7 +78,8 @@ try {
 				$serverResponse = "Car successfully added to database";
 
 			} catch (PDOException $ex) {
-				$serverResponse = "Problem with database: {$ex}, please try again later,";
+				error_log('Add car failed: ' . $ex->getMessage());
+				$serverResponse = 'Problem with database, please try again later.';
 			}//catch
 		} else {
 			$serverResponse = $nonValid;

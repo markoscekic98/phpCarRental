@@ -1,9 +1,8 @@
 <?php
-if(isset($_FILES['file'])) {
-	$fileGotten = $_FILES['file']['name'];
+require_once __DIR__ . '/../security/adminGuard.php';
+require_admin_api();
 
-	echo json_encode("success, " . $fileGotten);
-}
-else{
-	echo json_encode("fail, no files");
+if (isset($_FILES['file'])) {
+	$fileGotten = basename($_FILES['file']['name']);
+	echo json_encode('success, ' . $fileGotten);
 }
