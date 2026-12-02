@@ -1,5 +1,8 @@
 <?php
-if (isset($_POST['newPricePHP']) && isset($_POST['updateCarIDPHP'])) {
+require_once __DIR__ . '/../security/adminGuard.php';
+require_admin_api();
+
+if (isset($_POST['newPricePHP'], $_POST['updateCarIDPHP'])) {
 	$newPrice = $_POST['newPricePHP'];
 	$carIdUpdatePrice = $_POST['updateCarIDPHP'];
 

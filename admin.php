@@ -1,8 +1,11 @@
 <?php
 session_start();
 ob_start();
-require('connINI.php');
-include('security/antiCSRF.php');
+require 'connINI.php';
+require_once __DIR__ . '/security/adminGuard.php';
+require_admin_page();
+include 'security/antiCSRF.php';
+require_once __DIR__ . '/include/meta.php';
 //$url = 'http://localhost/bulmaPHP';
 //if($_SERVER['REQUEST_METHOD'] != 'POST'){
 //	// header("Location: {$url}/login.html");
@@ -11,28 +14,9 @@ include('security/antiCSRF.php');
 
 <!DOCTYPE html>
 <html lang="en">
-
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="MK International is world renown for its excellent mechanical keyboards"/>
-    <meta name="csrf-token" content="<?= CSRFTokenIni() ?>">
-    <title>Kola leading car rental</title>
-    <link rel="shortcut icon" href="img/strWheel.png" id="ikonica" type="image/x-icon"/>
-    <!-- <link rel="stylesheet" href="css/debug.css"> -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.1/css/bulma.min.css">
-    <link rel="stylesheet" href="css/helpers.css">
-    <!--    <link rel="stylesheet" href="css/grid.css">-->
-    <link rel="stylesheet" href="css/stylePhp.css">
-    <!--    <link rel="stylesheet" href="css/bulma-social.min.css">-->
-    <!--    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">-->
-    <link rel="stylesheet" href="https://unpkg.com/bulma-modal-fx/dist/css/modal-fx.min.css"/>
-</head>
-
-
+<?php $pageTitle = 'Admin — Kola'; $csrfMeta = true; include __DIR__ . '/include/head.php'; ?>
 <body>
-<main class="hero  is-fullheight">
+<main class="hero kola-page is-fullheight">
     <?php include('include/header.php');
     // hocu da napravim accourdian style za nekoliko radnji:
     //        - dodavanje vozila
@@ -42,7 +26,7 @@ include('security/antiCSRF.php');
 
     ?>
 
-    <section class="section  ">
+    <section class="section adminSection" style="max-width: 1120px; margin: 0 auto;">
 <!--        <div class="container ">-->
 <!--            <div class="tile is-ancestor is-centered">-->
 <!--                <div class="tile is-6 is-vertical is-parent m-3  notification darker adminTiles">-->
@@ -75,7 +59,7 @@ include('security/antiCSRF.php');
 <!--        </div>-->
         <div class="hero-body">
             <div class="container has-text-centered">
-                <h1 class="title has-text-white">
+                <h1 class="title">
                     Admin panel
                 </h1>
             </div>
@@ -198,12 +182,10 @@ include('security/antiCSRF.php');
     //	} else{
     //		echo "nije dobijena slika";
     //	}
-    include('include/footer.php');
+    include 'include/footer-icons.php';
     ?>
 </main>
-<script src="https://code.jquery.com/jquery-3.4.1.js" integrity="sha256-WpOohJOqMqqyKL9FccASB9O0KwACQJpFTUBLTYOVvVU="
-        crossorigin="anonymous"></script>
-<script src="https://use.fontawesome.com/releases/v5.1.0/js/all.js"></script>
+<?php include __DIR__ . '/include/scripts-common.php'; ?>
 <script src="https://cdn.jsdelivr.net/npm/sweetalert"></script>
 <script type="text/javascript" src="js/script.js"></script>
 <script type="text/javascript" src="adminModules/scripts/admin.js"></script>
