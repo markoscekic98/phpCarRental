@@ -152,6 +152,7 @@ if (!isset($_SESSION['adminLogin'])) {
 <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.2/rollups/aes.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/sweetalert"></script>
 <script type="text/javascript" src="js/script.js"></script>
+<script type="text/javascript" src="js/image-utils.js"></script>
 <script type="text/javascript" src="js/scriptProduct.js"></script>
 
 </body>

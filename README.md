@@ -45,6 +45,17 @@ php -S localhost:8080 -t .
 
 4. Open `http://localhost:8080/index.html`.
 
+## Image optimization
+
+Vehicle photos are large by default (~130 MB under `img/`). To resize originals and generate **WebP** siblings (used by the vehicles page with lazy loading):
+
+```bash
+pip install -r scripts/requirements.txt
+python scripts/optimize-images.py
+```
+
+Commit the updated `.jpg`/`.png` and new `.webp` files. The products UI loads WebP when supported and falls back to the path stored in the database.
+
 ## Improvements in this fork
 
 - **Passwords**: `password_hash()` / `password_verify()` for new users; legacy SHA-1 logins still work and are upgraded on sign-in.
