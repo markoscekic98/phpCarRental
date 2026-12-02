@@ -6,29 +6,23 @@ if (!isset($_SESSION['userLoggedIN'])) {
 	exit;
 }
 
+require_once __DIR__ . '/include/meta.php';
+
 $userId = (int) $_SESSION['userLoggedIN']->userID;
 $loginTime = $_SESSION['userLogInTimestamp'] ?? null;
+$pageTitle = 'Your account — Kola';
 ?>
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <?php require_once __DIR__ . '/include/meta.php'; ?>
-    <meta name="description" content="<?= htmlspecialchars(SITE_DESCRIPTION, ENT_QUOTES, 'UTF-8') ?>">
-    <title>Your account — Kola</title>
-    <link rel="shortcut icon" href="img/strWheel.png" type="image/x-icon"/>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.1/css/bulma.min.css">
-    <link rel="stylesheet" href="css/helpers.css">
-    <link rel="stylesheet" href="css/stylePhp.css">
-</head>
+<?php include __DIR__ . '/include/head.php'; ?>
 <body>
-<section class="hero is-fullheight">
-    <div class="hero-body">
+<section class="hero kola-page is-fullheight">
+    <?php include 'include/header.php'; ?>
+    <main class="hero-body kola-page-main">
         <div class="container">
-            <div class="box" style="max-width: 480px; margin: 0 auto;">
-                <h1 class="title">Welcome back</h1>
-                <p class="subtitle is-6">You are signed in to Kola car rental.</p>
+            <div class="box kola-glass-panel" style="max-width: 480px; margin: 0 auto;">
+                <h1 class="title" style="color: var(--kola-ink);">Welcome back</h1>
+                <p class="subtitle is-6" style="color: var(--kola-ink-soft);">You are signed in to Kola car rental.</p>
                 <table class="table is-fullwidth">
                     <tbody>
                     <tr>
@@ -44,12 +38,15 @@ $loginTime = $_SESSION['userLogInTimestamp'] ?? null;
                     </tbody>
                 </table>
                 <div class="buttons">
-                    <a class="button is-link" href="products.php">Browse vehicles</a>
-                    <a class="button is-light" href="logout.php">Log out</a>
+                    <a class="button" href="products.php">Browse vehicles</a>
+                    <a class="button is-dark" href="logout.php">Log out</a>
                 </div>
             </div>
         </div>
-    </div>
+    </main>
+    <?php include 'include/footer-icons.php'; ?>
 </section>
+<?php include __DIR__ . '/include/scripts-common.php'; ?>
+<script type="text/javascript" src="js/script.js"></script>
 </body>
 </html>

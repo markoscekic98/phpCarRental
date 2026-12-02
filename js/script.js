@@ -2,31 +2,15 @@
 window.onload = () => {
     datumFun();
     console.log('php radi');
-    ////////////template js(for burger menu in navbar)\\\\\\\\\\\\\\\\
-    var $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0); // Check if there are any navbar burgers
-    if ($navbarBurgers.length > 0) { // Add a click event on each of them
-        $navbarBurgers.forEach($el => {
-            $el.addEventListener('click', () => {
-                $('.navBarAnchor').css({
-                    'margin-right': '0px',
-                    'margin-bottom': '1.5rem'
-                });
-                $('.navbar-start p').css('color', 'silver');
-                // Get the target from the "data-target" attribute
-                var target = $el.dataset.target;
-                var $target = document.getElementById(target);
-                $target.style.width = "60%";
-                $target.style.marginLeft = '20%'; // Toggle the class on both the "navbar-burger" and the "navbar-menu"
-                $el.classList.toggle('is-active');
-                $target.classList.toggle('is-active');
-            });
+    document.querySelectorAll('.navbar-burger').forEach((burger) => {
+        burger.addEventListener('click', () => {
+            const targetId = burger.dataset.target;
+            const menu = document.getElementById(targetId);
+            if (!menu) return;
+            const open = menu.classList.toggle('is-active');
+            burger.classList.toggle('is-active', open);
+            burger.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
-    }
-    ////////////////  End of template js \\\\\\\\\\\\\\\\\\
-    document.querySelector('.navbar-burger').addEventListener('click', () => {
-        document.getElementById('navbar').style.backgroundColor = 'rgba(223, 223, 223, 0.4)'; //'rgba(5, 5, 5, 0.4)';
-        $('.burgerColor').css('color', '#272727');
-        $('.AboutHover p').css('color', 'white');
     });
     let count = 0;
     const loginRegisteButtons = document.getElementById('loginRegisterButtons');
@@ -35,20 +19,12 @@ window.onload = () => {
     // const getLoggedINLS = localStorage.getItem('LoggedIN');
     if(localStorage.getItem('LoggedIN') === 'true'){
         console.log("ulogovan korisnik");
-        $('#loginRegisterButtons').html(`<div class="button is-info ReLoButtons">
-                <a href="account.php"  class="navbar-item has-text-white">
-                  <p>Account</p></a>
+        $('#loginRegisterButtons').html(`<div class="buttons ReLoButtons">
+                <a href="account.php"><button type="button" class="button">Account</button></a>
               </div>`);
     }
     function datumFun() {
-        const datum = new Date();
-        satnica = datum.getHours();
-        var bulmaLogo = `<img src="https://bulma.io/images/made-with-bulma--semiwhite.png" alt="Made with Bulma" width="128" height="24">`;
-        var keycapLogo = `<link rel="shortcut icon" href="img/pbt-white.png" type="image/x-icon" />`;
-        if (satnica > 22 || satnica < 6) {
-            bulmaLogo = `<img src="https://bulma.io/images/made-with-bulma--dark.png" alt="Made with Bulma" width="128" height="24">`;
-        }
-        document.querySelector('#bulma').innerHTML = bulmaLogo;
+        /* Footer Cursor mark is icon-only; title/aria-label set in HTML */
     }
 
 

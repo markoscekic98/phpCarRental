@@ -1,185 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
-
-
-  <head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="MK International is world renown for its excellent mechanical keyboards" />
-    <title>Kola leading car rental</title>
-    <link rel="shortcut icon" href="img/strWheel.png" id="ikonica" type="image/x-icon" />
-    <!-- <link rel="stylesheet" href="css/debug.css"> -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.1/css/bulma.min.css">
-    <link rel="stylesheet" href="css/helpers.css">
-    <link rel="stylesheet" href="css/grid.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/bulma-social.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
-  </head>
-
-
+    <meta name="description" content="Kola — browse and rent vehicles online with secure registration and admin fleet management." />
+    <title>About — Kola car rental</title>
+    <link rel="shortcut icon" href="img/kola-favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
+    <link rel="stylesheet" href="css/kola-material.css" />
+    <link rel="stylesheet" href="css/helpers.css" />
+</head>
 <body>
-
-  <!--.hero-->
-  <section class="hero  is-fullheight">
- 
-    <header>
-      <nav class="navbar is-warning" id="navBoja" role="navigation" aria-label="Main navigation">
-        <div class="container">
-          <div class="navbar-brand is-tablet ">
-            <a href="index.html"><img src="img/strWheel.png" id='mkSwitch' width="90" height="20"></a>
-           <table id="headerBrend"> <tr><td><h1 class="title is-2 navPBrand" style="color:white">Kola</h1><td> </tr>
-            <tr><td><p class="is-small">Car rental platform</p></td></tr>
-          </table>
-            <div class="navbar-burger" data-target="navbar">
-              <span style="color:white"></span>
-              <span style="color:white"></span>
-              <span style="color:white"></span>
+<section class="hero kola-page is-fullheight">
+    <header class="kola-header">
+        <nav class="navbar" id="navBoja" role="navigation" aria-label="Main navigation">
+            <div class="container navbar-inner">
+                <div class="navbar-brand">
+                    <a href="index.html" title="Kola home">
+                        <img src="img/kola-logo.png" id="mkSwitch" width="120" height="40" alt="Kola car rental" />
+                    </a>
+                </div>
+                <button type="button" class="navbar-burger kola-glass-control" data-target="navbar" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="navbar-menu navBarAnchor" id="navbar">
+                    <div class="navbar-start">
+                        <div class="navbar-item AboutHover"><a href="products.php">Vehicles</a></div>
+                        <div class="navbar-item has-dropdown is-hoverable AboutHover">
+                            <a href="registration.php" class="navbar-link">Contact</a>
+                            <ul class="navbar-dropdown is-boxed">
+                                <li class="navbar-item"><a href="registration.php">Form</a></li>
+                                <li class="navbar-item"><a href="registration.php#a">Info</a></li>
+                            </ul>
+                        </div>
+                        <div class="navbar-item AboutHover"><a href="about.html">About Us</a></div>
+                    </div>
+                    <div class="navbar-end" id="loginRegisterButtons">
+                        <div class="buttons ReLoButtons">
+                            <a href="login.php"><button type="button" class="button is-outlined">Login</button></a>
+                            <a href="registration.php"><button type="button" class="button">Registration</button></a>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
-          <div class="navbar-menu navBarAnchor" id="navbar" style="margin-left: 20%;">
-            <div class="navbar-start">
-              <div class="navbar-item AboutHover">
-                <a href="products.php">
-                  <p>Vehicles</p>
-                </a>
-
-              </div>
-              <div class="navbar-item has-dropdown is-hoverable AboutHover ">
-                <a href="registration.php" class="navbar-link aPreventDefault">
-                  <p>Contact</p>
-                </a>
-                <ul class="navbar-dropdown is-boxed">
-                  <a href="registration.php" class="navbar-item burgerColor">Form</a>
-                  <a href="registration.php#a" class="navbar-item burgerColor">Info</a>
-
-                </ul>
-              </div>
-              <div class="navbar-item AboutHover">
-                <a href="about.html">
-                  <p>About Us</p>
-                </a>
-
-              </div>
-
-            </div>
-            <div class="navbar-end">
-              <div class="button is-info ReLoButtons">
-                <a href="login.php" class="navbar-item has-text-white">
-                  <p>Login</p></a>
-              </div>
-              <div class="button is-success ReLoButtons">
-                <a href="registration.php" class="navbar-item has-text-white">
-                  <p>Register</p></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </nav>
+        </nav>
     </header>
 
-
-    <main class="hero-foot  center is-desktop aboutDesktopWidth" style="padding: 2rem;">
-      <main class="hero-foot is-mobile-only" style="max-width:99%;">
-        <div class="center-column has-text-centered subtitle centerBlack" >
-         
-        
-
-           <h2 class="title is-2 white "> About MK</h2>
-
-          <p class="content is-medium aboutText" >Based in Taiwan, MK founded its own brand in 2008 and became a manufacturing company that
-            has strived to provide users with mechanical keyboards of the highest standard since day one. Fast forward
-            to now, we are one of the top mechanical keyboard manufacturers in the world and have built a reputation for
-            providing products that are innovative, performance oriented and solidly built. Our ultimate goal is to have
-            our logo be synonymous with excellence and product satisfaction. Having already established business partnerships in over 30 countries, MK has made a name for ourselves
-            globally. We are eager to continue expanding, giving consumers in every corner of the world a channel to
-            purchase and experience MK products.  Moving forward, we will be aiming to reach even greater heights, tirelessly figuring out ways to come up
-            with products that help users optimize their typing experience. Whether you're working or playing, give your
-            fingers the comfort they deserve.</p>
+    <main class="kola-page-main center" style="padding: 2rem 1rem;">
+        <div class="centerBlack kola-glass-panel has-text-centered">
+            <h2 class="title">About Kola</h2>
+            <p class="content is-medium aboutText">Kola is a modern car rental platform built for drivers who want a simple, transparent booking experience. Browse sedans, SUVs, and hybrids with clear daily rates, reserve dates online, and manage your account from one place.</p>
+            <p class="content is-medium aboutText">Our fleet is maintained to high standards, with flexible pick-up windows and support when you need it. Whether you are planning a weekend away or need a reliable car for work, Kola helps you get moving quickly — safely and affordably.</p>
+            <p class="content is-medium aboutText">Fleet managers use the built-in admin tools to add vehicles, update pricing, and oversee rentals, so what you see on the site always reflects what is available on the lot.</p>
         </div>
-        <hr class="devider"
-          style="background: linear-gradient(90deg, rgba(0,212,255,0.6110644086990165) 0%, rgba(9,9,121,1) 50%, rgba(0,212,255,0.61) 100%);">
-        <div class="center-column abcd" id="autor" style="margin-top:5%">
-          <h3 class="title center is-3 whiteText">Author</h3><br>
-          <div class="tiles center ">
-            <div class="tile is-15 ">
-           
-              <div class="tile is-parent is-8 ">
-                <article class="tile is-child ">
-
-                  <ul>
-                    <li>
-                      <p class="subtitle is-4 whiteText">Marko Scekic</p>
-                    </li>
-                  </ul>
-                  <ul>
-                    <li>
-                      <p class="subtitle is-4 whiteText">Broj Indeksa: <span class=""> 331/17<span></p>
-                    </li>
-                  </ul>
-                  <ul>
-                    <li>
-                      <p class="subtitle is-4 whiteText">This website is built for school course 'Web Programiranje 2'
-                      </p>
-                    </li>
-                  </ul>
-
-                </article>
-              </div>
-            </div>
-          </div>
-        </div>
-      </main>
     </main>
 
-    <!-- https://aldi.github.io/bulma-social/ for favicons -->
-    <div class="hero-foot" id="footerBoja">
-      <nav class="tabs">
-        <div class="container center-column white">
-          <ul>
-            <li>
-              <span class="icon is-medium">
-                <i class="fab fa-linkedin"></i>
-                <span>
-            </li>
-            <li>
-              <span class="icon is-medium ">
-                <i class="fab fa-github"></i>
-              </span>
-            </li>
-            <li>
-              <a id="bulma" href="https://bulma.io">
-              </a>
-            </li>
-            <li>
-              <span class="icon is-medium">
-                <i class="fas fa-file-pdf"></i>
-              </span>
-            </li>
+    <footer class="kola-footer" id="footerBoja">
+        <nav aria-label="Footer links">
+            <div class="container footer-inner">
+                <ul>
+                    <li><span class="icon is-medium"><i class="fab fa-linkedin"></i></span></li>
+                    <li><span class="icon is-medium"><i class="fab fa-github"></i></span></li>
+                    <li>
+                        <a href="https://cursor.com" rel="noopener noreferrer" title="Made with Cursor" aria-label="Made with Cursor">
+                            <span class="icon is-medium" aria-hidden="true"><svg class="kola-icon-cursor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><path fill="currentColor" d="M11.503.131L1.891 5.678a.84.84 0 0 0-.42.726v11.188c0 .3.162.575.42.724l9.609 5.55a1 1 0 0 0 .998 0l9.61-5.55a.84.84 0 0 0 .42-.724V6.404a.84.84 0 0 0-.42-.726L12.497.131a1.01 1.01 0 0 0-.996 0M2.657 6.338h18.55c.263 0 .43.287.297.515L12.23 22.918c-.062.107-.229.064-.229-.06V12.335a.59.59 0 0 0-.295-.51l-9.11-5.257c-.109-.063-.064-.23.061-.23"/></svg></span>
+                        </a>
+                    </li>
+                    <li><span class="icon is-medium"><i class="fas fa-file-pdf"></i></span></li>
+                    <li><span class="icon is-medium"><i class="fas fa-user-shield"></i></span></li>
+                </ul>
+            </div>
+        </nav>
+    </footer>
+</section>
 
-            <li>
-              <span class="icon is-medium">
-                <i class="fas fa-user-shield"></i>
-              </span>
-            </li>
-
-          </ul>
-        </div>
-      </nav>
-    </div>
-  </section>
-
-
-
-
-
-
-  <script src="https://cdn.jsdelivr.net/combine/npm/jquery@3.4.1/dist/jquery.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/js-cookie@beta/dist/js.cookie.min.js"></script>
-  <script src="https://use.fontawesome.com/releases/v5.1.0/js/all.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.2/rollups/aes.js"></script>
-  <script type="text/javascript" src="js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/combine/npm/jquery@3.4.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/js-cookie@beta/dist/js.cookie.min.js"></script>
+<script src="https://use.fontawesome.com/releases/v5.1.0/js/all.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.2/rollups/aes.js"></script>
+<script type="text/javascript" src="js/script.js"></script>
 </body>
-
 </html>

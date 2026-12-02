@@ -3,9 +3,7 @@ header table tr{
     border-bottom: 0 solid rgba(255, 0, 0, 0);
 }
 .hero {
-
-    background: url("../img/city.jpg") center/cover;
-
+    background: url("../img/osman-rana-9rRBct37OAI-unsplash.jpg") center/cover;
 }
 
 .keyboardPositioning {
@@ -14,8 +12,7 @@ header table tr{
 
 @media (max-width: 900px) {
     .hero {
-        background: url("../img/city.jpg") center/cover;
-
+        background: url("../img/osman-rana-9rRBct37OAI-unsplash.jpg") center/cover;
     }
 
     .keyboardPositioning {
@@ -116,8 +113,17 @@ header table tr{
 .icon{
     color:white;
 }
-#bulma{
-    border-bottom:0px solid rgba(255, 255, 255, 0);
+.made-with-cursor {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #ffc857 !important;
+    padding: 0.4rem 0.75rem;
+    border: 1px solid rgba(245, 166, 35, 0.5);
+    border-radius: 999px;
+    text-decoration: none !important;
 }
 #navBoja {
     background: rgb(0, 0, 0);

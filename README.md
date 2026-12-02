@@ -1,6 +1,6 @@
 # Kola — PHP Car Rental
 
-A Bulma-based car rental demo built with PHP, MySQL, and jQuery. Users can register, sign in, and browse the fleet; admins manage inventory from a separate panel.
+A Material Design (glass UI) car rental demo built with PHP, MySQL, and jQuery. Users can register, sign in, and browse the fleet; admins manage inventory from a separate panel.
 
 This tree is based on [markoscekic98/phpCarRental](https://github.com/markoscekic98/phpCarRental), with security and configuration improvements on branch `cursor/php-car-rental-improvements-e936`.
 
@@ -63,7 +63,7 @@ Commit the updated `.jpg`/`.png` and new `.webp` files. The products UI loads We
 - **CSRF**: Tokens generated with `random_bytes()`; comparison uses `hash_equals()`.
 - **Database**: UTF-8 connection, real prepared statements, optional local config file.
 - **Hygiene**: Removed hardcoded credential comments, fixed PDO `bindParam` bugs, sanitized admin HTML output, corrected site meta descriptions and header links.
-- **Account page**: Simple Bulma layout with session details and navigation.
+- **Account page**: Glass Material layout with session details and navigation.
 
 ## Fork on GitHub
 

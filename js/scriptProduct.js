@@ -108,37 +108,20 @@ $.ajax('productsAjax.php', {
                     ? KolaImages.lazyCarPictureHtml(p.image, alt)
                     : `<img src="${p.image}" alt="${alt}" loading="lazy" decoding="async">`;
                 htmlAjax +=
-                    `<div class="card">
+                    `<article class="card md-vehicle-card">
   <div class="card-image">
     <figure class="image is-4by3">
       ${picture}
     </figure>
   </div>
   <div class="card-content">
-    <div class="media">
-      <div class="media-left">
-<!--        <figure class="image is-48x48">-->
-<!--          <img src="https://bulma.io/images/placeholders/96x96.png" alt="Placeholder image">-->
-<!--        </figure>-->
-      </div>
-      <div class="media-content">
-        <p class="title is-3">${p.brand} ${p.model}</p>
-      </div>
-    </div>
-
-    <div class="content p-0">
-  
-
- 
-
-<!--      <time datetime="2016-1-1">11:09 PM - 1 Jan 2016</time>-->
-<div class="buttons">
-<button class="button is-info">$${p.initialPriceCar}</button>
-<button class="button is-dark korpa" value="${p.carID}" id="idKorpa">More info</button>
-</div>
+    <p class="title is-3">${p.brand} ${p.model}</p>
+    <div class="buttons">
+      <button type="button" class="button is-info">$${p.initialPriceCar} / day</button>
+      <button type="button" class="button is-dark korpa" value="${p.carID}" id="idKorpa">Details</button>
     </div>
   </div>
-</div>`;
+</article>`;
             }); //foreach
             $('#keyboardHtml').html(htmlAjax);
         } //// function funKeyboardsHtmlDynamic(data)

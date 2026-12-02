@@ -1,174 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
-
-
-  <head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="MK International is world renown for its excellent mechanical keyboards" />
-    <title>Kola leading car rental</title>
-    <link rel="shortcut icon" href="img/strWheel.png" id="ikonica" type="image/x-icon" />
-    <!-- <link rel="stylesheet" href="css/debug.css"> -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.1/css/bulma.min.css">
-    <link rel="stylesheet" href="css/helpers.css">
-    <link rel="stylesheet" href="css/grid.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/bulma-social.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
-  </head>
-<style>
-  .hero {
-    background: url(img/homepageMK.jpg) center/cover;
-
-  }
-
-  @media (max-width: 900px) {
-    .hero {
-      background: url(img/homepageMK.jpg) center/cover;
-
-    }
-  }
-
-  @media (max-width: 420px) {
-    .hero {
-      background: url(img/homepageMK-small.jpg) center/cover;
-
-    }
-  }
-</style>
-
+    <meta name="description" content="Kola — browse and rent vehicles online with secure registration and admin fleet management." />
+    <title>Cart — Kola</title>
+    <link rel="shortcut icon" href="img/kola-favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
+    <link rel="stylesheet" href="css/kola-material.css" />
+    <link rel="stylesheet" href="css/helpers.css" />
+</head>
 <body>
-
-  <!--.hero-->
-  <section class="hero  is-fullheight">
-    <header>
-      <nav class="navbar is-warning" id="navBoja" role="navigation" aria-label="Main navigation">
-        <div class="container">
-          <div class="navbar-brand is-tablet ">
-            <a href="index.html"><img src="img/pbt-white.png" id='mkSwitch' width="90" height="20"></a>
-            <p class="title is-4 navPBrand" style="color:white">Mechanical<br>Keyboard</p>
-            <div class="navbar-burger" data-target="navbar">
-              <span style="color:white"></span>
-              <span style="color:white"></span>
-              <span style="color:white"></span>
+<section class="hero kola-page is-fullheight">
+    <header class="kola-header">
+        <nav class="navbar" id="navBoja" role="navigation" aria-label="Main navigation">
+            <div class="container navbar-inner">
+                <div class="navbar-brand">
+                    <a href="index.html" title="Kola home"><img src="img/kola-logo.png" id="mkSwitch" width="120" height="40" alt="Kola car rental" /></a>
+                </div>
+                <button type="button" class="navbar-burger kola-glass-control" data-target="navbar" aria-label="Open menu"><span></span><span></span><span></span></button>
+                <div class="navbar-menu navBarAnchor" id="navbar">
+                    <div class="navbar-start">
+                        <div class="navbar-item AboutHover"><a href="products.php">Vehicles</a></div>
+                        <div class="navbar-item AboutHover"><a href="about.html">About Us</a></div>
+                    </div>
+                    <div class="navbar-end">
+                        <a href="cart.html" id="cartAncher" class="navbar-item" title="Cart">
+                            <span class="icon is-medium"><i class="fa fa-cart-arrow-down"></i></span>
+                        </a>
+                    </div>
+                </div>
             </div>
-          </div>
-          <div class="navbar-menu navBarAnchor" id="navbar" style="margin-left: 20%;">
-            <div class="navbar-start">
-              <div class="navbar-item AboutHover">
-                <a href="products.php">
-                  <p>Keyboards</p>
-                </a>
-
-              </div>
-              <div class="navbar-item has-dropdown is-hoverable AboutHover ">
-                <a href="registration.php" class="navbar-link aPreventDefault">
-                  <p>Contact</p>
-                </a>
-                <ul class="navbar-dropdown is-boxed">
-                  <a href="registration.php" class="navbar-item burgerColor">Form</a>
-                  <a href="registration.php#a" class="navbar-item burgerColor">Info</a>
-
-                </ul>
-              </div>
-              <div class="navbar-item AboutHover">
-                <a href="about.html">
-                  <p>About Us</p>
-                </a>
-
-              </div>
-
-            </div>
-            <div class="navbar-end">
-              <div class="buttons has-addons cart">
-                <a href="cart.html" id="cartAncher" class="navbar-item has-text-white">
-                  <span class="icon is-medium">
-                    <i class="fa fa-cart-arrow-down"></i>
-                  </span></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </nav>
+        </nav>
     </header>
 
-
-    <main class="hero-foot  center is-desktop" style="padding: 2rem;">
-      <main class="hero-foot is-mobile-only" style="max-width:99%;">
-
-        <div class="column abcd" id="localStorageCart">
-          <main class="hero-body center" id="emptyCart">
-
-
-            <div id="grid" style="width: 768px;">
-            
-                <div id="a" class="center-column has-text-centered subtitle">
-                    <h2 class="title is-2 white ">Cart is empty</h2><br>
-                    <p class='content is-medium'>Plese click 'Add to cart' button on desired products</p>
-            
-                </div>
-            
-            </div>
-            
-          </main>
-          <!-- <h2>Cart is empty</h2> -->
+    <main class="kola-page-main center" style="padding: 2rem 1rem;">
+        <div class="abcd kola-glass-panel has-text-centered" id="localStorageCart">
+            <main id="emptyCart">
+                <h2 class="title">Cart is empty</h2>
+                <p class="content is-medium">Please choose a vehicle on the fleet page.</p>
+                <p class="mt-6"><a class="button" href="products.php">Browse vehicles</a></p>
+            </main>
         </div>
-        <!-- <hr class="devider">
-        <div class="column abcd" id="priceCart" style="margin-top:5%">
-
-        </div> -->
-      </main>
     </main>
 
-    <!-- https://aldi.github.io/bulma-social/ for favicons -->
-    <div class="hero-foot" id="footerBoja">
-      <nav class="tabs">
-        <div class="container center-column white">
-          <ul>
-            <li>
-              <span class="icon is-medium">
-                <i class="fab fa-linkedin"></i>
-                <span>
-            </li>
-            <li>
-              <span class="icon is-medium ">
-                <i class="fab fa-github"></i>
-              </span>
-            </li>
-            <li>
-              <a id="bulma" href="https://bulma.io">
-              </a>
-            </li>
-            <li>
-              <span class="icon is-medium">
-                <i class="fas fa-file-pdf"></i>
-              </span>
-            </li>
+    <footer class="kola-footer" id="footerBoja">
+        <nav aria-label="Footer links">
+            <div class="container footer-inner">
+                <ul>
+                    <li><span class="icon is-medium"><i class="fab fa-linkedin"></i></span></li>
+                    <li><span class="icon is-medium"><i class="fab fa-github"></i></span></li>
+                    <li>
+                        <a href="https://cursor.com" rel="noopener noreferrer" title="Made with Cursor" aria-label="Made with Cursor">
+                            <span class="icon is-medium" aria-hidden="true"><svg class="kola-icon-cursor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><path fill="currentColor" d="M11.503.131L1.891 5.678a.84.84 0 0 0-.42.726v11.188c0 .3.162.575.42.724l9.609 5.55a1 1 0 0 0 .998 0l9.61-5.55a.84.84 0 0 0 .42-.724V6.404a.84.84 0 0 0-.42-.726L12.497.131a1.01 1.01 0 0 0-.996 0M2.657 6.338h18.55c.263 0 .43.287.297.515L12.23 22.918c-.062.107-.229.064-.229-.06V12.335a.59.59 0 0 0-.295-.51l-9.11-5.257c-.109-.063-.064-.23.061-.23"/></svg></span>
+                        </a>
+                    </li>
+                    <li><span class="icon is-medium"><i class="fas fa-file-pdf"></i></span></li>
+                    <li><span class="icon is-medium"><i class="fas fa-user-shield"></i></span></li>
+                </ul>
+            </div>
+        </nav>
+    </footer>
+</section>
 
-            <li>
-              <span class="icon is-medium">
-                <i class="fas fa-user-shield"></i>
-              </span>
-            </li>
-
-          </ul>
-        </div>
-      </nav>
-    </div>
-  </section>
-
-
-
-
-
-
-  <script src="https://cdn.jsdelivr.net/combine/npm/jquery@3.4.1/dist/jquery.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/js-cookie@beta/dist/js.cookie.min.js"></script>
-  <script src="https://use.fontawesome.com/releases/v5.1.0/js/all.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.2/rollups/aes.js"></script>
-  <script type="text/javascript" src="js/script.js"></script>
-
+<script src="https://cdn.jsdelivr.net/combine/npm/jquery@3.4.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/js-cookie@beta/dist/js.cookie.min.js"></script>
+<script src="https://use.fontawesome.com/releases/v5.1.0/js/all.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.2/rollups/aes.js"></script>
+<script type="text/javascript" src="js/script.js"></script>
 </body>
-
 </html>
