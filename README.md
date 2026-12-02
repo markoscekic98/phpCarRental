@@ -4,15 +4,26 @@ A Bulma-based car rental demo built with PHP, MySQL, and jQuery. Users can regis
 
 This tree is based on [markoscekic98/phpCarRental](https://github.com/markoscekic98/phpCarRental), with security and configuration improvements on branch `cursor/php-car-rental-improvements-e936`.
 
-## Requirements
+## Quick start (Windows + Docker)
+
+See **[SETUP-WINDOWS.md](SETUP-WINDOWS.md)** for a single-page guide (Docker Desktop, demo logins, troubleshooting).
+
+```bash
+docker compose up -d --build
+# App: http://localhost:8080/index.html
+```
+
+The database is created from **`database/schema.sql`** on first container start.
+
+## Requirements (manual install)
 
 - PHP 8.0+ (8.1+ recommended)
-- MySQL or MariaDB with the `kola` schema (`kolaDiagram.mwb` in the repo)
+- MySQL 8 or MariaDB with the `kola` database
 - Apache or nginx with PHP, or the built-in server for local dev
 
-## Setup
+## Setup (manual)
 
-1. Import the database using the MySQL Workbench model `kolaDiagram.mwb` (or your existing `kola` dump).
+1. Import **`database/schema.sql`** in MySQL (or use `kolaDiagram.mwb` in MySQL Workbench).
 2. Copy `config.example.php` to `config.local.php` and set database credentials:
 
 ```php
