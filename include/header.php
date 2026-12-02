@@ -15,18 +15,18 @@
             <div class="navbar-menu navBarAnchor" id="navbar" style="margin-left: 20%;">
                 <div class="navbar-start">
                     <div class="navbar-item AboutHover">
-                        <a href="products.html">
+                        <a href="products.php">
                             <p>Vehicles</p>
                         </a>
 
                     </div>
                     <div class="navbar-item has-dropdown is-hoverable AboutHover ">
-                        <a href="contact.html" class="navbar-link aPreventDefault">
+                        <a href="registration.php" class="navbar-link aPreventDefault">
                             <p>Contact</p>
                         </a>
                         <ul class="navbar-dropdown is-boxed">
-                            <a href="contact.html" class="navbar-item burgerColor">Form</a>
-                            <a href="contact.html#a" class="navbar-item burgerColor">Info</a>
+                            <a href="registration.php" class="navbar-item burgerColor">Form</a>
+                            <a href="registration.php#a" class="navbar-item burgerColor">Info</a>
 
                         </ul>
                     </div>
