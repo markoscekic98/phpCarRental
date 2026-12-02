@@ -103,11 +103,15 @@ $.ajax('productsAjax.php', {
         function funHtmlDynamic(data) {
             let htmlAjax = ``;
             data.forEach(p => {
+                const alt = `${p.brand} ${p.model}`;
+                const picture = typeof KolaImages !== 'undefined'
+                    ? KolaImages.lazyCarPictureHtml(p.image, alt)
+                    : `<img src="${p.image}" alt="${alt}" loading="lazy" decoding="async">`;
                 htmlAjax +=
                     `<div class="card">
   <div class="card-image">
     <figure class="image is-4by3">
-      <img src="${p.image}" alt="${p.brand}_${p.model}_${p.carID}">
+      ${picture}
     </figure>
   </div>
   <div class="card-content">

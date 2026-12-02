@@ -1,8 +1,9 @@
 <?php
 
 session_start();
-include('security/antiCSRF.php');
-$checkboxShaVal = base64_encode(openssl_random_pseudo_bytes(16, $crypto_strong));
+include 'security/antiCSRF.php';
+require_once __DIR__ . '/include/meta.php';
+$checkboxShaVal = bin2hex(random_bytes(16));
 if (!isset($_SESSION['adminLogin'])) {
 	$_SESSION['adminLogin'] = $checkboxShaVal;
 }
@@ -12,7 +13,7 @@ if (!isset($_SESSION['adminLogin'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="MK International is world renown for its excellent mechanical keyboards" />
+    <meta name="description" content="<?= htmlspecialchars(SITE_DESCRIPTION, ENT_QUOTES, 'UTF-8') ?>" />
     <meta name="csrf-token" content="<?= CSRFTokenIni() ?>">
     <title>Kola leading car rental</title>
     <link rel="shortcut icon" href="img/strWheel.png" id="ikonica" type="image/x-icon" />
@@ -151,6 +152,7 @@ if (!isset($_SESSION['adminLogin'])) {
 <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.2/rollups/aes.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/sweetalert"></script>
 <script type="text/javascript" src="js/script.js"></script>
+<script type="text/javascript" src="js/image-utils.js"></script>
 <script type="text/javascript" src="js/scriptProduct.js"></script>
 
 </body>

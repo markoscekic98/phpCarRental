@@ -1,5 +1,7 @@
 <?php
-require('../connINI.php');
+require_once __DIR__ . '/../security/adminGuard.php';
+require_admin_api();
+require '../connINI.php';
 try{
 	$getAllCars = $conn ->query("select   carbrand.brand,  carmodel.model, car.carID ,car.image, 
        car.initialPriceCar, car.color, car.bodyType, car.year,car.fuel, car.hp, car.numOfDoors
