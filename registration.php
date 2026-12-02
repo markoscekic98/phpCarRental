@@ -2,7 +2,8 @@
 
 session_start();
 
-include('security/antiCSRF.php')
+include 'security/antiCSRF.php';
+require_once __DIR__ . '/include/meta.php';
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -11,7 +12,7 @@ include('security/antiCSRF.php')
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="MK International is world renown for its excellent mechanical keyboards" />
+    <meta name="description" content="<?= htmlspecialchars(SITE_DESCRIPTION, ENT_QUOTES, 'UTF-8') ?>" />
     <meta name="csrf-token" content="<?= CSRFTokenIni() ?>">
     <title>Kola leading car rental</title>
     <link rel="shortcut icon" href="img/strWheel.png" id="ikonica" type="image/x-icon" />
